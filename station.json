@@ -1,18 +1,31 @@
 {
  "format": "myradio/station-1",
  "name": "ふじの朝ラジオ",
- "description": "国産スポーツカーとゲーム、それに普段のニュースを、毎朝短く届ける自分用ラジオ。",
- "tagline": "車・ゲーム・朝のニュース",
+ "description": "",
+ "tagline": "",
  "logo": "logo.svg",
  "url": "https://hujinomituki.github.io/myradio/",
  "repo": "https://github.com/Hujinomituki/myradio",
  "language": "ja",
- "languages": ["ja"],
- "schedule": {"every": "day", "time": "07:00", "timezone": "Asia/Tokyo"},
+ "languages": [
+  "ja"
+ ],
+ "schedule": {
+  "every": "day",
+  "time": "07:00",
+  "timezone": "Asia/Tokyo"
+ },
  "episodes": "episodes.json",
- "character": {"pack": "character/character.json", "thumbnail": "character/base.png", "note": "AIで生成したキャラクターです"},
- "credits": ["キャスター：myradioテンプレートのキャラクター（自由使用可）"],
- "caster": "ふじの朝ラジオ",
- "audio": {"dir": "audio", "keep_days": 30},
+ "character": {
+  "pack": "character/character.json",
+  "thumbnail": "character/base.png",
+  "note": ""
+ },
+ "credits": [],
+ "caster": "",
+ "audio": {
+  "dir": "audio",
+  "keep_days": 30
+ },
  "weather": true
 }
